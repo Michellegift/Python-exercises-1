@@ -1,0 +1,9 @@
+# reverse a list manually
+original = [1, 2, 3, 4]
+reversed_list = []
+i = len(original) - 1
+while i >= 0:
+    reversed_list.append(original[i])
+    i -= 1
+else:
+    print("Reversed list is:", reversed_list)
